@@ -1,0 +1,142 @@
+{
+  "job_title": "Senior AI Engineer \u2014 Founding Team",
+  "stats": {
+    "total_candidates_loaded": 10,
+    "hard_rejected": 9,
+    "after_hard_negative_filter": 1,
+    "matching_must_have_semantic": 1,
+    "eligible_band": 0,
+    "borderline_band": 1,
+    "selected_for_shortlist": 1,
+    "thresholds": {
+      "min_semantic_composite": 0.32,
+      "min_final_score_for_shortlist": 0.3,
+      "min_search_rank_score": 0.3,
+      "min_python_score": 0.3,
+      "shortlist_limit": 100
+    },
+    "score_distribution": {
+      "top_5": [
+        0.6831,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "top_20": [
+        0.6831,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "mean": 0.1083,
+      "median": 0.05
+    }
+  },
+  "top_20": [
+    {
+      "candidate_id": "CAND_0000031",
+      "rank": 1,
+      "final_score": 0.6831,
+      "tier": "borderline",
+      "hard_reject": false,
+      "semantic_score": 0.7265,
+      "recruiter_summary": "Recommendation Systems Engineer: Borderline fit (0.68); Embeddings/vector retrieval evidence: embedding, faiss, pinecone; Gap: Python not evidenced."
+    },
+    {
+      "candidate_id": "CAND_0000022",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.1355,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    },
+    {
+      "candidate_id": "CAND_0000009",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.1925,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    },
+    {
+      "candidate_id": "CAND_0000013",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.14550000000000002,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    },
+    {
+      "candidate_id": "CAND_0000023",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.14675000000000002,
+      "recruiter_summary": "Not recommended: No production search/ranking/retrieval evidence in career or skills."
+    },
+    {
+      "candidate_id": "CAND_0000046",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.2525,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    },
+    {
+      "candidate_id": "CAND_0000037",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.216,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    },
+    {
+      "candidate_id": "CAND_0000006",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.2125,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    },
+    {
+      "candidate_id": "CAND_0000049",
+      "rank": 0,
+      "final_score": 0.05,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.2125,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    },
+    {
+      "candidate_id": "CAND_0000028",
+      "rank": 0,
+      "final_score": 0.0,
+      "tier": "reject",
+      "hard_reject": true,
+      "semantic_score": 0.0955,
+      "recruiter_summary": "Not recommended: Primary role is non-technical without production ML/search career evidence."
+    }
+  ],
+  "selected": [
+    {
+      "candidate_id": "CAND_0000031",
+      "rank": 1,
+      "score": 0.6831,
+      "reasoning": "Recommendation Systems Engineer: Borderline fit (0.68); Embeddings/vector retrieval evidence: embedding, faiss, pinecone; Gap: Python not evidenced."
+    }
+  ]
+}

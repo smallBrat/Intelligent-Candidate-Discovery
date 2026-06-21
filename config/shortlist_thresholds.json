@@ -1,0 +1,14 @@
+{
+  "shortlist_limit": 100,
+  "retrieval_pool_size": 500,
+  "rerank_pool_size": 500,
+  "critical_skill_min": 1,
+  "must_have_min": 0.1,
+  "role_fit_min": 0.2,
+  "domain_fit_min": 0.0,
+  "contradiction_max": 0.35,
+  "min_critical_skills_for_eligible": 2,
+  "min_critical_skills_for_borderline": 1,
+  "min_must_have_ratio_for_eligible": 0.35,
+  "borderline_score_cap": 0.45
+}

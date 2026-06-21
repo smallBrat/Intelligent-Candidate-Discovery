@@ -1,0 +1,27 @@
+{
+  "shortlist_limit": 100,
+  "retrieval_pool_size": 500,
+  "rerank_pool_size": 500,
+  "min_years_experience": 4.0,
+  "max_years_experience_soft": 12.0,
+  "min_python_score": 0.30,
+  "min_search_rank_score": 0.30,
+  "min_eval_framework_score": 0.20,
+  "min_product_company_signal": 0.25,
+  "min_recent_coding_signal": 0.30,
+  "min_semantic_composite": 0.32,
+  "min_final_score_for_shortlist": 0.30,
+  "hard_reject_research_only": true,
+  "hard_reject_consulting_only": true,
+  "hard_reject_langchain_only": true,
+  "hard_reject_no_recent_code": true,
+  "hard_reject_cv_only_no_nlp": true,
+  "hard_reject_marketing_primary": true,
+  "weights": {
+    "semantic": 0.55,
+    "behavioral": 0.20,
+    "retrieval": 0.10,
+    "rerank": 0.15
+  },
+  "soft_penalty_cap": 0.35
+}
